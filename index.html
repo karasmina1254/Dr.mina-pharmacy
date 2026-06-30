@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+     <h1>Dr.Mina pharmacy</h1>
+    <p>Welcome to Dr. Mina's pharmacy!</p>
+        <nav>
+            <a href="#Home">Home</a>
+            <a href="#Products">products</a>
+            <a href="#Services">Services</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+   </header>
+    <section id="Home">
+     <h2 class="section-title">Home</h2>
+     <p>Welcome to Dr. Mina's pharmacy! We are dedicated to providing you with the best healthcare products and services. Our team of experienced pharmacists is here to assist you with all your pharmaceutical needs.</p>
+        <p>At Dr. Mina's pharmacy, we offer a wide range of prescription medications, over-the-counter drugs, and health supplements. We also provide personalized consultations to ensure you receive the right medication for your health condition.</p>
+        <nav id="category">
+            <h3>Categories</h3>
+            <a href="#prescription">Prescription Medications</a>
+            <a href="#otc">Over-the-Counter Drugs</a>
+            <a href="#supplements">Health Supplements</a>
+        </nav>
+    </section>
+    <section id="Products">
+        <h2 class="section-title">products</h2>
+<script>
+    let product1 = {
+        name: "Aspirin",
+        price: 10,
+        description: "Aspirin is a common pain reliever and anti-inflammatory medication. It is used to reduce fever, relieve pain, and prevent blood clots."
+    };
+    document.write("<h3>" + product1.name + " | $" + product1.price + "</h3>");
+    
+    let product2 = {
+        name: "Vitamin C",
+        price: 15,
+        description: "Vitamin C is an essential nutrient that supports the immune system and promotes healthy skin. It is commonly taken as a supplement to prevent or treat vitamin C deficiency."
+    };
+    document.write("<h3>" + product2.name + " | $" + product2.price + "</h3>");
+    
+    let product3 = {
+        name: "Cough Syrup",
+        price: 20,
+        description: "Cough syrup is a medication used to relieve coughing. It typically contains ingredients that suppress the cough reflex or help to loosen mucus in the airways."
+    };
+    document.write("<h3>" + product3.name + " | $" + product3.price + "</h3>");
+    
+    let massageForPro1 = "I want to buy " + product1.name + ". The price of " + product1.name + " is $" + product1.price + ".";
+    let massageForPro2 = "I want to buy " + product2.name + ". The price of " + product2.name + " is $" + product2.price + ".";
+    let massageForPro3 = "I want to buy " + product3.name + ". The price of " + product3.name + " is $" + product3.price + ".";
+    
+    function whatsapp(message) {
+        window.open("https://wa.me/+201201096664?text=" + encodeURIComponent(message), "_blank");
+    }
+    
+    document.write("<button class=\"buy-button\" onclick=\"whatsapp('" + massageForPro1 + "')\">Buy " + product1.name + " Now</button><br><br>");
+    document.write("<button class=\"buy-button\" onclick=\"whatsapp('" + massageForPro2 + "')\">Buy " + product2.name + " Now</button><br><br>");
+    document.write("<button class=\"buy-button\" onclick=\"whatsapp('" + massageForPro3 + "')\">Buy " + product3.name + " Now</button>");
+</script>
+    </section>
+    <section id="Services">
+        <h2 class="section-title">Our Services</h2>
+        <p>We offer a variety of services to meet your healthcare needs, including:</p>
+        <ol>
+            <li>Prescription refills</li>
+            <li>Health consultations</li>
+            <li>Vaccination services</li>
+            <li>Medication management</li>
+            <li>Delivery services</li>
+        </ol>
+    </section>
+    <section id="Contact">
+        <h2 class="section-title">Contact Us</h2>
+        <p>If you have any questions or need assistance, please feel free to contact us:</p>
+        <ol>
+            <li>Phone: +201201096664</li>
+            <li>Email: info@drminapharmacy.com</li>
+        </ol>
+    </section>
+</body>
+</html>

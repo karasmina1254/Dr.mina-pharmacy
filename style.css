@@ -1,0 +1,88 @@
+*{
+    color: #fff;
+    font-family: system-ui;
+    background: #001;
+    text-decoration: none;
+}
+h1{
+    color: aqua;
+    text-align: center;
+    padding: 20px;
+}
+header{
+    text-align: center;
+    padding: 20px;
+    color:aqua;
+}
+ a{
+    padding: 10px 20px;
+    transition: 0.3s;
+    text-align: center;
+}
+#Home{
+    border-radius: 5px;
+}
+header a:hover{
+    background: aqua;
+    color: #001;
+    border-radius: 5px;
+}
+#category{
+    padding: 20px;
+}
+#category a{
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    justify-content: center;
+}
+#category a:hover{
+    background: aqua;
+    color: #001;
+}
+#Products h2{
+    color: aqua;
+    text-align: center;
+    font-size: xx-large;
+}
+#Products h3{
+    display: flex;
+    flex: 1;
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid #fff;
+    border-radius: 5px;
+}
+#Products h3:hover{
+    background: aqua;
+    color: #001;
+}
+.section-title {
+    color: aqua;
+    text-align: center;
+    margin-top: 40px;
+}
+.buy-button {
+    color: aqua;
+    background-color: #001;
+    border: #fff solid 1px;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    font-size: x-large;
+    display: flex;
+    flex:auto;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+}
+.buy-button:hover {
+    background-color: aqua;
+    color: #001;
+}
